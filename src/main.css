@@ -1,0 +1,51 @@
+body{
+    background-color: #F7D4F0;
+    color: #251822;
+    font-family: Inter, Arial, serif;
+}
+
+button{
+    background-color: #A4749E;
+    color: white;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr; /* 3 columns, middle is 2x */
+
+}
+
+#navbar{
+    position: sticky; /* Allows the nav bar to move when i move off it*/
+    display:flex; /*Keeps it so the text in the menu goes left to right*/
+
+    border-radius: 0;
+    justify-content: center;
+    background-color: #A4749E;
+    top: 0;
+    padding: 20px;
+    z-index: 10000;/* what layer it is on (uppermost layer)*/
+    word-spacing: 10px;
+    box-shadow: #251822 1px 1px 20px;
+}
+#navbar a { /*targets all hyperlinked elements in the nav bar (words)*/
+    color: white;
+    text-decoration: none; /*turns off the hyperlink default stuff*/
+    margin: 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#navbar a:hover {
+    color: #005A5A;
+}
+
+/*
+# selects something by its specific ID
+. selects something by its specific class
+ */
+
+image{
+    width: 400px;
+    height: 250px;
+}

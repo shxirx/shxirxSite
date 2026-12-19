@@ -1,0 +1,18 @@
+div{
+    display:grid;
+    background-color: #C0A0BC;
+    padding: 20px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: #251822 1px 1px 20px;
+}
+div + div { /* adding spacing between the divs */
+    margin-top: 50px;
+
+}
+
+img{
+    max-width: 400px;
+    max-height: 250px;
+    box-shadow: #251822 1px 1px 20px;
+}
