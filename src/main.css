@@ -18,22 +18,23 @@ button{
 #navbar{
     position: sticky; /* Allows the nav bar to move when i move off it*/
     display:flex; /*Keeps it so the text in the menu goes left to right*/
-
-    border-radius: 0;
+    align-items: center;
+    justify-content: center;
     background-color: #A4749E;
     top: 0;
     padding: 10px;
+    border-radius: 0;
     z-index: 10000;/* what layer it is on (uppermost layer)*/
-    word-spacing: 10px;
     box-shadow: #251822 1px 1px 20px;
 }
 #navbar a { /*targets all hyperlinked elements in the nav bar (words)*/
     color: white;
     text-decoration: none; /*turns off the hyperlink default stuff*/
-    justify-content: center;
+    align-items: center;
     margin: 0 10px;
     font-size: 20px;
     font-weight: bold;
+    padding: 10px;
 }
 
 #navbar a:hover {
@@ -41,9 +42,11 @@ button{
 }
 
 #navbar img {
+    position:absolute;
+    left: 15px;
     max-height: 50px;
-    padding: 1px;
-    justify-self: left;
+    max-width: 25%;
+    padding: 5px;
     border-radius: 15px;
     box-shadow: none    ;
 
