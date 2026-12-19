@@ -20,10 +20,9 @@ button{
     display:flex; /*Keeps it so the text in the menu goes left to right*/
 
     border-radius: 0;
-    justify-content: center;
     background-color: #A4749E;
     top: 0;
-    padding: 20px;
+    padding: 10px;
     z-index: 10000;/* what layer it is on (uppermost layer)*/
     word-spacing: 10px;
     box-shadow: #251822 1px 1px 20px;
@@ -31,6 +30,7 @@ button{
 #navbar a { /*targets all hyperlinked elements in the nav bar (words)*/
     color: white;
     text-decoration: none; /*turns off the hyperlink default stuff*/
+    justify-content: center;
     margin: 0 10px;
     font-size: 20px;
     font-weight: bold;
@@ -40,12 +40,22 @@ button{
     color: #005A5A;
 }
 
+#navbar img {
+    max-height: 50px;
+    padding: 1px;
+    justify-self: left;
+    border-radius: 15px;
+    box-shadow: none    ;
+
+}
+
 /*
 # selects something by its specific ID
 . selects something by its specific class
  */
 
-image{
-    width: 400px;
-    height: 250px;
+img{
+    max-width: 25%;
+    max-height: 100px;
+    box-shadow: #251822 1px 1px 20px;
 }
