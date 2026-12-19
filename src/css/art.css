@@ -1,11 +1,14 @@
-div{
+body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.art{
     display:grid;
     background-color: #C0A0BC;
     padding: 20px;
     border-radius: 25px;
     box-shadow: #251822 1px 1px 20px;
 }
-div + div { /* adding spacing between the divs */
-    margin-top: 50px;
 
-}
