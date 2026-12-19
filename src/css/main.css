@@ -16,12 +16,13 @@ button{
 }
 
 #navbar{
+    top: 0; /*Need this to make the sticky nav bar work -> why: */
     position: sticky; /* Allows the nav bar to move when i move off it*/
     display:flex; /*Keeps it so the text in the menu goes left to right*/
 
     border-radius: 0;
     background-color: #A4749E;
-    top: 0;
+
     padding: 10px;
     z-index: 10000;/* what layer it is on (uppermost layer)*/
     word-spacing: 10px;

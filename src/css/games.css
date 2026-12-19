@@ -15,4 +15,5 @@ img{
     max-width: 400px;
     max-height: 250px;
     box-shadow: #251822 1px 1px 20px;
+    justify-self: center;
 }
